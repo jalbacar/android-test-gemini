@@ -1,0 +1,4 @@
+toml
+[libraries]
+# ... otras librerías ...
+androidx-lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycleViewmodelKtx" }

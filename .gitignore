@@ -1,0 +1,44 @@
+# IDE files (Android Studio)
+.idea/
+*.iml
+*.hprof
+*.orig
+local.properties
+.gradle/
+build/
+captures/
+.DS_Store
+
+# Generated files
+*/build/
+app/build/
+**/build/
+*/*/build/
+*/*/*/build/
+
+# Local configuration files (sensitive information)
+local.properties
+
+# Android Studio Profiler files
+*.hprof
+
+# Keystore files (sensitive information)
+*.jks
+*.keystore
+
+# Google Services file (if you download it locally, otherwise keep if checked in)
+# google-services.json
+
+# Crashlytics files
+com_crashlytics_export_strings.xml
+
+# Emulator snapshot files
+*.snap
+
+# Log files
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
+

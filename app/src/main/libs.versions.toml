@@ -1,0 +1,4 @@
+toml
+[versions]
+# ... otras versiones ...
+lifecycleViewmodelKtx = "2.6.1"
